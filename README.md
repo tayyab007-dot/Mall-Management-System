@@ -23,7 +23,7 @@ Real-time infrastructure system overview tracking current tenants, spatial categ
 ![System Dashboard](screenshots/dashbaord.png)
 
 ### 🛒 POS Checkout Terminal
-Records dynamic merchant customer transactions, calculating structural invoice valuations, and logging real-time operational entries.
+Records dynamic merchant customer transactions, calculating structural invoice valuations, and logging real-time Operational Interprise.
 ![POS Checkout Terminal](screenshots/terms.png)
 
 ### 🧾 Financial Sales Ledger
