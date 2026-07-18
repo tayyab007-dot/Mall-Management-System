@@ -8,7 +8,7 @@ A robust, three-layer relational database solution designed to seamlessly bridge
 
 The system shifts critical business logic away from the application layer directly into the database engine using advanced database mechanisms, achieving full compliance with **Third Normal Form (3NF)**.
 
-### The 3-Layer Design
+### The 3-Layer Design/layout
 
 1. **Mall Infrastructure Layer:** Tracks physical property layouts (`floors` and `shops` tables) using rigid relational mapping.
 2. **Business Contracts Layer:** Binds external merchants to distinct commercial slots via lease profiles. It enforces a strict **1:1 relationship constraint** ensuring a physical unit can hold only one active lease at any time.
